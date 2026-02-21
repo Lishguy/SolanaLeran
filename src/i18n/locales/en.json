@@ -1,0 +1,183 @@
+{
+  "nav": {
+    "courses": "Courses",
+    "labs": "Labs",
+    "credentials": "Credentials",
+    "community": "Community",
+    "startLearning": "Start Learning"
+  },
+  "hero": {
+    "headline": "Learn Solana",
+    "subheadline": "Project-based courses, interactive labs, and on-chain credentials—built for developers shipping real programs.",
+    "ctaPrimary": "Start Learning",
+    "ctaSecondary": "Explore Curriculum",
+    "chips": {
+      "beginner": "Beginner friendly",
+      "languages": "Rust + TypeScript",
+      "credentials": "Earn credentials"
+    }
+  },
+  "whyLearn": {
+    "headline": "High-impact skills.",
+    "body": "Solana is the highest-throughput blockchain. Learn to write secure programs, ship frontends, and design token economies—then prove it with on-chain credentials.",
+    "chips": {
+      "finality": "400ms finality",
+      "fees": "<$0.002 avg fee",
+      "hiring": "Hiring +42% YoY"
+    }
+  },
+  "learningPaths": {
+    "headline": "Pick a track.",
+    "subheadline": "Three paths. One goal: ship production-grade work.",
+    "tracks": {
+      "developer": {
+        "title": "Smart Contract Developer",
+        "description": "Write, test, and deploy Solana programs."
+      },
+      "security": {
+        "title": "Security Auditor",
+        "description": "Find bugs before mainnet. Learn the exploit landscape."
+      },
+      "product": {
+        "title": "Product Engineer",
+        "description": "Connect wallets, build UIs, and design token flows."
+      }
+    },
+    "openButton": "Open"
+  },
+  "courseOverview": {
+    "headline": "Module by module.",
+    "body": "Each module is a shipped milestone. No fluff—just production patterns.",
+    "modules": {
+      "accounts": "Accounts & Rent",
+      "instructions": "Instructions & CPI",
+      "token": "Token Program & ATA",
+      "testing": "Testing & Mainnet Deployment"
+    },
+    "viewSyllabus": "View full syllabus"
+  },
+  "interactiveLab": {
+    "headline": "Write. Compile. Test.",
+    "body": "An in-browser IDE with Solana tooling preconfigured. Get instant feedback, run tests, and deploy to devnet without leaving the lesson.",
+    "chips": {
+      "compile": "Auto-compile",
+      "test": "Test runner",
+      "deploy": "Devnet deploy"
+    }
+  },
+  "credentials": {
+    "headline": "Prove your skill.",
+    "body": "Earn a certificate and an NFT badge when you complete a track. Employers can verify your work on-chain—instantly.",
+    "chips": {
+      "nft": "NFT badge",
+      "verify": "On-chain verify",
+      "shareable": "Shareable"
+    }
+  },
+  "community": {
+    "headline": "Learn together.",
+    "body": "Join a global cohort of builders. Get feedback, pair on bugs, and access grants when you ship.",
+    "chips": {
+      "study": "Study groups",
+      "workshops": "Live workshops",
+      "grants": "Grants & bounties"
+    }
+  },
+  "mentors": {
+    "headline": "Learn from builders.",
+    "body": "Our mentors are active engineers, auditors, and product leaders who ship on Solana every week.",
+    "chips": {
+      "engineers": "Core engineers",
+      "auditors": "Auditors",
+      "leaders": "Product leaders"
+    }
+  },
+  "successStories": {
+    "headline": "Graduates ship.",
+    "body": "Alumni have joined core teams, won hackathons, and launched products used by thousands.",
+    "chips": {
+      "hired": "Hired by core teams",
+      "hackathons": "Hackathon wins",
+      "products": "Live products"
+    }
+  },
+  "pricing": {
+    "headline": "Choose your pace.",
+    "subheadline": "Start free. Upgrade when you're ready to certify.",
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "price": "Free",
+        "description": "All courses, labs, and community.",
+        "cta": "Start free"
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "$29/mo",
+        "description": "Priority feedback, certificates, NFT badges.",
+        "cta": "Go Pro"
+      },
+      "teams": {
+        "name": "Teams",
+        "price": "$49/seat",
+        "description": "Shared progress, admin, custom curriculum.",
+        "cta": "Contact Sales"
+      }
+    }
+  },
+  "faq": {
+    "headline": "Questions?",
+    "items": {
+      "experience": {
+        "question": "Do I need blockchain experience?",
+        "answer": "No prior blockchain experience required. Our courses start from the basics and progress to advanced topics. Familiarity with programming concepts is helpful."
+      },
+      "languages": {
+        "question": "What languages will I use?",
+        "answer": "You'll primarily use Rust for Solana programs and TypeScript for client-side development. We provide resources to help you learn both."
+      },
+      "duration": {
+        "question": "How long does a track take?",
+        "answer": "Most learners complete a track in 8-12 weeks with 10-15 hours per week of study. You can learn at your own pace."
+      },
+      "certificates": {
+        "question": "Are certificates really on-chain?",
+        "answer": "Yes! Upon completion, you receive an NFT certificate minted on Solana that anyone can verify on-chain. It's permanently tied to your wallet."
+      },
+      "jobs": {
+        "question": "Can I get a job after?",
+        "answer": "Many of our graduates have been hired by Solana core teams, DeFi protocols, and Web3 startups. We also provide job placement support."
+      }
+    }
+  },
+  "footer": {
+    "headline": "Start building.",
+    "body": "Join thousands of developers learning Solana—one shipped project at a time.",
+    "ctaPrimary": "Start Learning",
+    "ctaSecondary": "View Curriculum",
+    "links": {
+      "courses": "Courses",
+      "labs": "Labs",
+      "credentials": "Credentials",
+      "community": "Community",
+      "privacy": "Privacy",
+      "terms": "Terms"
+    },
+    "copyright": "© 2025 Solana Academy. Open source and community-driven."
+  },
+  "gamification": {
+    "xp": "XP",
+    "streak": "Day Streak",
+    "achievements": "Achievements",
+    "leaderboard": "Leaderboard",
+    "level": "Level"
+  },
+  "dashboard": {
+    "title": "Your Progress",
+    "coursesInProgress": "Courses in Progress",
+    "completedCourses": "Completed Courses",
+    "certificatesEarned": "Certificates Earned",
+    "continueLearning": "Continue Learning",
+    "recentActivity": "Recent Activity"
+  }
+}

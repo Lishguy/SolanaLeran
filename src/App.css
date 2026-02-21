@@ -1,0 +1,42 @@
+/* App-specific styles */
+
+/* Ensure smooth scrolling for GSAP */
+html.has-scroll-smooth {
+  overflow: hidden;
+}
+
+html.has-scroll-smooth body {
+  overflow: hidden;
+}
+
+/* Section base styles */
+section {
+  position: relative;
+  will-change: transform;
+}
+
+/* Pin spacer fix for GSAP */
+.pin-spacer {
+  pointer-events: none;
+}
+
+.pin-spacer > * {
+  pointer-events: auto;
+}
+
+/* Image loading optimization */
+img {
+  content-visibility: auto;
+}
+
+/* Prevent text selection during scroll animations */
+.is-scrolling * {
+  user-select: none;
+}
+
+/* Mobile touch optimization */
+@media (pointer: coarse) {
+  .hover-lift:hover {
+    transform: none;
+  }
+}

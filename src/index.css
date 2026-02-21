@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 233 71% 9%;
+    --foreground: 230 60% 97%;
+    --card: 233 60% 14%;
+    --card-foreground: 230 60% 97%;
+    --popover: 233 60% 14%;
+    --popover-foreground: 230 60% 97%;
+    --primary: 78 100% 59%;
+    --primary-foreground: 233 71% 9%;
+    --secondary: 233 50% 20%;
+    --secondary-foreground: 230 60% 97%;
+    --muted: 233 50% 20%;
+    --muted-foreground: 230 30% 75%;
+    --accent: 78 100% 59%;
+    --accent-foreground: 233 71% 9%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 233 40% 30%;
+    --input: 233 40% 30%;
+    --ring: 78 100% 59%;
+    --radius: 0.625rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-[#070A29] text-[#F5F7FF] antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+  
+  code, pre, .font-mono {
+    font-family: 'IBM Plex Mono', monospace;
+  }
+}
+
+@layer utilities {
+  /* Custom gradient backgrounds */
+  .bg-gradient-radial {
+    background: radial-gradient(ellipse at center, var(--tw-gradient-from), var(--tw-gradient-to));
+  }
+  
+  /* Neon glow effects */
+  .glow-lime {
+    box-shadow: 0 0 40px rgba(182, 255, 46, 0.18);
+  }
+  
+  .glow-lime-strong {
+    box-shadow: 0 0 60px rgba(182, 255, 46, 0.3);
+  }
+  
+  /* Text gradient */
+  .text-gradient-lime {
+    background: linear-gradient(135deg, #B6FF2E 0%, #2ED573 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  /* Card hover lift */
+  .hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .hover-lift:hover {
+    transform: translateY(-8px);
+  }
+  
+  /* Custom scrollbar */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: #0B0F3A;
+    border-radius: 3px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #2A3270;
+    border-radius: 3px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #3A4280;
+  }
+  
+  /* Animation utilities */
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+  
+  .animate-pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+  
+  @keyframes pulse-glow {
+    0%, 100% {
+      opacity: 0.5;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+  
+  /* Perspective for 3D transforms */
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+}
+
+/* Monaco Editor customizations */
+.monaco-editor {
+  .overflow-guard {
+    border-radius: 0 0 22px 22px;
+  }
+}
+
+/* Selection color */
+::selection {
+  background: rgba(182, 255, 46, 0.3);
+  color: #F5F7FF;
+}
+
+/* Focus styles */
+*:focus-visible {
+  outline: 2px solid #B6FF2E;
+  outline-offset: 2px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
